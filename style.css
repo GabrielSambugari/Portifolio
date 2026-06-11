@@ -1,0 +1,99 @@
+/* Configuração geral do fundo e da letra do site */
+body {
+    background-color: #f9faff;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+
+.barra-topo {
+    border-bottom: 1px solid #000000;
+    padding: 20px;
+}
+
+
+.logo-texto {
+    padding-left: 50px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.links-topo {
+    padding-right: 50px;
+}
+
+.links-topo a {
+    text-decoration: none;
+    color: black;
+}
+
+
+.titulo-principal {
+    
+    color: #222222;
+}
+
+.texto-descricao {
+    font-size: 16px;
+    color: #666666;
+    line-height: 1.5;
+}
+
+.foto-perfil {
+    border-radius: 50000px;
+}
+
+
+.titulo-secao {
+    font-size: 28px;
+    color: #222222;
+}
+
+
+.card-projeto {
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+}
+
+.conteudo-projeto {
+    padding: 40px;
+}
+
+.conteudo-projeto h3 {
+    font-size: 20px;
+    margin: 0 0 10px 0;
+}
+
+.conteudo-projeto p {
+    color: #666666;
+    margin: 0;
+}
+
+
+.imagem-direita {
+    display: block;
+    border-radius: 0 10px 10px 0;
+}
+
+
+
+
+.campo-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #0084ff;
+    border-radius: 5px;
+}
+
+
+.rodape {
+    border-top: 1px solid #097fee;
+    padding: 30px;
+}
+
+.redes-sociais {
+    color: #2e2c2c;
+    margin: 0 0 10px 0;
+}
+
